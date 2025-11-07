@@ -1,0 +1,21 @@
+.divButtons {
+	display: grid;
+	grid-template-columns: repeat(3, 20vh);
+	grid-template-rows: repeat(3, 20vh);
+	text-align: center;
+	justify-content: center;
+	margin-top: 2vh;
+}
+
+.fieldButton {
+	border: none;
+	cursor: pointer;
+	margin: 0.3vh;
+	font-size: 10vh;
+	border-radius: 5%;
+	background: rgb(219, 217, 217);
+}
+
+.fieldButton:hover {
+	background: rgb(10, 199, 199);
+}
